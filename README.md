@@ -41,9 +41,37 @@ property-mini-listings/
 
 ---
 
+## 📸 Screenshot
+
+![Homes & Beyond Listings Screenshot](./image.png)
+
+## 🎯 Success Criteria
+- Listings render dynamically from properties.js.
+
+- Search and sort features work smoothly using computed properties.
+
+- Conditional “Not Available” labels + grayscale effect display correctly.
+
+- Interface is responsive and error‑free.
+
+- Codebase demonstrates reusable components and logical organisation.
+
+## 🔮 Stretch Goals Implemented
+- ✅ Persist bookmarks in localStorage.
+
+- ✅ Add a price range filter slider.
+
+- ✅ Animate card transitions during search/sorting.
+
+- ✅ Display total active listings dynamically in the header.
+
 ## 🛠️ Installation & Run Instructions
 
-1. **Clone the repository**
+ **Clone the repository**
    ```bash
-   git clone https://github.com/<your-username>/property-mini-listings.git
+   git clone https://github.com/lukhangelelandu-crypto/property-mini-listings.git
    cd property-mini-listings
+   npm install
+   npm run dev 
+   http://localhost:5173
+
